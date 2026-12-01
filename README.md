@@ -64,7 +64,7 @@ The two models used different learning-rate schedules. These differences describ
 - [Model and training code](bordereye/ml/bev) retains the original Python namespace. Run `python -m bordereye.ml.bev.training.train_bev --help` for the training interface.
 - [Configurations](configs) include the scratch training recipe, normalization and historical post-processing settings. The three main runs used seeds 3101, 3102 and 3103.
 - [Checkpoint registry](models/registry.json) gives the role, selected epoch and SHA-256 digest of each of the seven Git LFS files. The warm-start and fine-tuned models are reported separately from the three-run mean.
-- [Results](results) include per-class scores, published baseline comparisons, geometric errors and the exploratory channel-omission pilot.
+- [Results](results) include per-class scores, published baseline comparisons, geometric errors and the exploratory channel-omission pilot. The pilot tables use the channel names from Figure 1 and zero-based indices. Each `omit_NN` run was retrained with channel NN omitted.
 - [Official split files](bordereye/ml/bev/data/official_splits) identify the benchmark frames.
 
 The code is derived from the BorderEye WiSAR3D research snapshot. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff).
