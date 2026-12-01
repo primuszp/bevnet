@@ -4,7 +4,7 @@
     "expected_sha256": "96e389574e7ba52cf3ac8f8b3129c232bffe5f0d3fd8686dcbec9dd40ffec2b5",
     "epoch_1based": 4,
     "role": "Historical warm-start reference",
-    "file": "models/v8_boundary.pt",
+    "file": "models/bevnet-wisar3d-18ch-warm-start-reference.pt",
     "bytes": 29026769,
     "channels": 18
   },
@@ -13,7 +13,7 @@
     "expected_sha256": "9fdbc351c4db31f344a3b202a5ae357c1503410984c30a0a66df7eb9f85edd33",
     "epoch_1based": 101,
     "role": "Independent scratch run, 120 completed epochs",
-    "file": "models/seed3101_120.pt",
+    "file": "models/bevnet-wisar3d-18ch-scratch-seed3101.pt",
     "bytes": 29026769,
     "channels": 18
   },
@@ -22,7 +22,7 @@
     "expected_sha256": "b8945a89568283781c6aaa8964565b0afee101cd5bd7ae308693049b1291dd29",
     "epoch_1based": 117,
     "role": "Independent scratch run, 120 completed epochs",
-    "file": "models/seed3102_120.pt",
+    "file": "models/bevnet-wisar3d-18ch-scratch-seed3102.pt",
     "bytes": 29027601,
     "channels": 18
   },
@@ -31,7 +31,7 @@
     "expected_sha256": "e05d8a0cee096b316212a9ac9c0d852d9540eadb0ad820a23b3abb2ef4be18fb",
     "epoch_1based": 2,
     "role": "Fine-tuned derivative of seed3102",
-    "file": "models/seed3102_finetune20.pt",
+    "file": "models/bevnet-wisar3d-18ch-finetuned.pt",
     "bytes": 29026705,
     "channels": 18
   },
@@ -40,7 +40,7 @@
     "expected_sha256": "16e6587b72a617e1ca18b79d148ed8006e01f922979aeec07694ce191bccb04d",
     "epoch_1based": 108,
     "role": "Independent scratch run, 120 completed epochs",
-    "file": "models/seed3103_120.pt",
+    "file": "models/bevnet-wisar3d-18ch-scratch-seed3103.pt",
     "bytes": 29026769,
     "channels": 18
   },
@@ -49,7 +49,7 @@
     "expected_sha256": "2c9f16e9a3ec7c5f83c8834b70a95039f6b6281371a6b187a940448692dc1a86",
     "epoch_1based": 40,
     "role": "Full-validation 18-channel control",
-    "file": "models/ablation_A_40.pt",
+    "file": "models/bevnet-wisar3d-18ch-control-epoch40.pt",
     "bytes": 29027473,
     "channels": 18
   },
@@ -58,7 +58,7 @@
     "expected_sha256": "2d1aa00a78f6b4e72b3ce6a8be7c2ac7df2e4a69fed6acd3c93b921fec34b55d",
     "epoch_1based": 40,
     "role": "Full-validation 7-channel control",
-    "file": "models/ablation_B_40.pt",
+    "file": "models/bevnet-wisar3d-7ch-control-epoch40.pt",
     "bytes": 28969425,
     "channels": 7
   }
