@@ -1,0 +1,11 @@
+model,source,mAP_percent,NDS_percent,mATE_m,mASE,mAOE_rad,rank_mAP,rank_NDS
+"Ours: mean of seeds 3101, 3102, 3103","Measured, three-run mean",70.62148437665088,72.51509362765086,0.05651673848297812,0.19165751087978375,0.5195646642777131,1,4
+HEDNet,WiSAR3D published baseline (rounded),66.53999999999999,74.21,0.0909,0.154,0.2985,2,3
+DSVT (Voxel),WiSAR3D published baseline (rounded),65.27,74.75,0.0814,0.1454,0.2466,3,1
+VoxelNeXt,WiSAR3D published baseline (rounded),63.94,74.26,0.0779,0.1468,0.2378,4,2
+CenterPoint,WiSAR3D published baseline (rounded),60.760000000000005,71.46000000000001,0.0853,0.157,0.2928,5,5
+VoxelNeXt2d,WiSAR3D published baseline (rounded),58.050000000000004,71.27,0.1036,0.1476,0.2141,6,6
+Voxel-RCNN,WiSAR3D published baseline (rounded),50.62,63.82,0.1721,0.2297,0.288,7,7
+PV-RCNN,WiSAR3D published baseline (rounded),50.43,62.53999999999999,0.1782,0.2345,0.3478,8,8
+PointRCNN,WiSAR3D published baseline (rounded),41.63,52.76,0.2903,0.3355,0.4577,9,9
+PointPillars,WiSAR3D published baseline (rounded),35.92,50.79,0.1547,0.1982,0.6774,10,10

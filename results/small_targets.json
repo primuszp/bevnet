@@ -1,0 +1,53 @@
+{
+  "Ball": {
+    "observed_delta_pp": 15.492006480721482,
+    "block_25": {
+      "interval_pp": [
+        11.028984410483318,
+        21.28990052144001
+      ],
+      "valid_replicates": 1000
+    },
+    "block_50": {
+      "interval_pp": [
+        10.08546465158497,
+        22.99926082709514
+      ],
+      "valid_replicates": 1000
+    }
+  },
+  "Cone": {
+    "observed_delta_pp": 2.878698248351302,
+    "block_25": {
+      "interval_pp": [
+        1.3970531464493772,
+        4.553208076629342
+      ],
+      "valid_replicates": 1000
+    },
+    "block_50": {
+      "interval_pp": [
+        1.2523721032271504,
+        4.573122619701418
+      ],
+      "valid_replicates": 1000
+    }
+  },
+  "Sitting_person": {
+    "observed_delta_pp": 13.442192454760086,
+    "block_25": {
+      "interval_pp": [
+        10.09901342006599,
+        17.000484429867235
+      ],
+      "valid_replicates": 1000
+    },
+    "block_50": {
+      "interval_pp": [
+        9.54960261852359,
+        17.755536318275247
+      ],
+      "valid_replicates": 1000
+    }
+  }
+}

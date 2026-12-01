@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript when using BevNet."
+title: "BevNet: Compact 3D Object Detection in UAV LiDAR Using Multichannel Geometric Rasters"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/primuszp/bevnet"
+authors:
+  - family-names: Primusz
+    given-names: Péter
+  - family-names: Kisfaludi
+    given-names: Balázs
+  - family-names: Czimber
+    given-names: Kornél

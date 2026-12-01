@@ -1,0 +1,42 @@
+{
+  "A": {
+    "metrics": {
+      "mAP": 0.6519075024058405,
+      "NDS": 0.6819781263352059,
+      "mATE": 0.06286237223497741,
+      "mASE": 0.20366553680718333,
+      "mAOE_rad": 0.5973258401641248
+    },
+    "checkpoint_sha256": "2c9f16e9a3ec7c5f83c8834b70a95039f6b6281371a6b187a940448692dc1a86",
+    "prediction_sha256": "1d554324ae7717fbd4fc44905d42b9a105a0b807f0e93bcf372e09d2bee0df0a",
+    "settings": {
+      "split": "test",
+      "confidence_floor": 0.01,
+      "nms_iou": 0.2,
+      "score_mode": "hm",
+      "postprocess_config": null,
+      "max_boxes_per_frame": 500,
+      "center_correction": null
+    }
+  },
+  "B": {
+    "metrics": {
+      "mAP": 0.5554195508734545,
+      "NDS": 0.6229304888885838,
+      "mATE": 0.06626786566906707,
+      "mASE": 0.21933852222386613,
+      "mAOE_rad": 0.643069331395927
+    },
+    "checkpoint_sha256": "2d1aa00a78f6b4e72b3ce6a8be7c2ac7df2e4a69fed6acd3c93b921fec34b55d",
+    "prediction_sha256": "46bb80d799c92c7cbab2d8826b19ad258dd309fbe53d43d97463c275281549b0",
+    "settings": {
+      "split": "test",
+      "confidence_floor": 0.01,
+      "nms_iou": 0.2,
+      "score_mode": "hm",
+      "postprocess_config": null,
+      "max_boxes_per_frame": 500,
+      "center_correction": null
+    }
+  }
+}

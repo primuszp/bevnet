@@ -1,0 +1,11 @@
+model,parameters_M,mAP_percent,NDS_percent,source
+CenterPoint-UAV,5.98,71.14,78.24,CenterPoint-UAV published retrained configuration
+VoxelNeXt-L,33.42,68.15,76.82,CenterPoint-UAV published retrained configuration
+VoxelNeXt-2D,18.47,66.51,76.02,CenterPoint-UAV published retrained configuration
+CenterPoint,4.21,65.23,73.72,CenterPoint-UAV published retrained configuration
+HEDNet,12.65,64.3,73.35,CenterPoint-UAV published retrained configuration
+PV-RCNN,13.51,54.18,64.75,CenterPoint-UAV published retrained configuration
+Voxel R-CNN,16.76,52.79,64.94,CenterPoint-UAV published retrained configuration
+PointRCNN,4.04,43.53,56.36,CenterPoint-UAV published retrained configuration
+PointPillars,5.34,34.85,51.34,CenterPoint-UAV published retrained configuration
+Ours: three-run mean,2.405898,70.62148437665088,72.51509362765086,Measured

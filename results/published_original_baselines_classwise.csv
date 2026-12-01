@@ -1,0 +1,199 @@
+class_name,model,AP_percent
+Vehicle,PointPillars,82.23
+Vehicle,PointRCNN,89.48
+Vehicle,PV-RCNN,90.64999999999999
+Vehicle,Voxel-RCNN,91.02
+Vehicle,CenterPoint,92.04
+Vehicle,VoxelNeXt2d,87.62
+Vehicle,VoxelNeXt,92.61
+Vehicle,DSVT (Voxel),92.23
+Vehicle,HEDNet,92.64
+Mattress,PointPillars,63.839999999999996
+Mattress,PointRCNN,67.16
+Mattress,PV-RCNN,66.33
+Mattress,Voxel-RCNN,55.37
+Mattress,CenterPoint,77.99000000000001
+Mattress,VoxelNeXt2d,71.00999999999999
+Mattress,VoxelNeXt,82.15
+Mattress,DSVT (Voxel),75.94
+Mattress,HEDNet,78.05
+Ball,PointPillars,17.84
+Ball,PointRCNN,0
+Ball,PV-RCNN,20.26
+Ball,Voxel-RCNN,35.82
+Ball,CenterPoint,45.97
+Ball,VoxelNeXt2d,54.010000000000005
+Ball,VoxelNeXt,55.08
+Ball,DSVT (Voxel),56.589999999999996
+Ball,HEDNet,55.36
+Gazebo,PointPillars,93.67
+Gazebo,PointRCNN,95.55
+Gazebo,PV-RCNN,95.02000000000001
+Gazebo,Voxel-RCNN,94.77
+Gazebo,CenterPoint,94.35
+Gazebo,VoxelNeXt2d,94.25
+Gazebo,VoxelNeXt,96.00999999999999
+Gazebo,DSVT (Voxel),94.31
+Gazebo,HEDNet,96.26
+Canopy,PointPillars,92.34
+Canopy,PointRCNN,93.19
+Canopy,PV-RCNN,93.65
+Canopy,Voxel-RCNN,93.05
+Canopy,CenterPoint,93.02
+Canopy,VoxelNeXt2d,92.62
+Canopy,VoxelNeXt,93.7
+Canopy,DSVT (Voxel),94.06
+Canopy,HEDNet,93.35
+Chair,PointPillars,34.43
+Chair,PointRCNN,44.12
+Chair,PV-RCNN,53.73
+Chair,Voxel-RCNN,56.93
+Chair,CenterPoint,63.56
+Chair,VoxelNeXt2d,56.39999999999999
+Chair,VoxelNeXt,66.55
+Chair,DSVT (Voxel),65.66
+Chair,HEDNet,62.33
+Small_table,PointPillars,28.610000000000003
+Small_table,PointRCNN,59.330000000000005
+Small_table,PV-RCNN,66.75999999999999
+Small_table,Voxel-RCNN,68.74
+Small_table,CenterPoint,71.72
+Small_table,VoxelNeXt2d,64.41
+Small_table,VoxelNeXt,77.39
+Small_table,DSVT (Voxel),72.7
+Small_table,HEDNet,76.64999999999999
+Big_table,PointPillars,43.1
+Big_table,PointRCNN,45.49
+Big_table,PV-RCNN,50.91
+Big_table,Voxel-RCNN,50.980000000000004
+Big_table,CenterPoint,60.699999999999996
+Big_table,VoxelNeXt2d,54.449999999999996
+Big_table,VoxelNeXt,61.51
+Big_table,DSVT (Voxel),63.28
+Big_table,HEDNet,61.01
+Tripod_pipe,PointPillars,10.979999999999999
+Tripod_pipe,PointRCNN,30.570000000000004
+Tripod_pipe,PV-RCNN,60.84
+Tripod_pipe,Voxel-RCNN,62.970000000000006
+Tripod_pipe,CenterPoint,67.10000000000001
+Tripod_pipe,VoxelNeXt2d,62.94
+Tripod_pipe,VoxelNeXt,69.89
+Tripod_pipe,DSVT (Voxel),65.14999999999999
+Tripod_pipe,HEDNet,67.92
+Barrel,PointPillars,29.599999999999998
+Barrel,PointRCNN,41.980000000000004
+Barrel,PV-RCNN,57.96
+Barrel,Voxel-RCNN,59.21999999999999
+Barrel,CenterPoint,62.870000000000005
+Barrel,VoxelNeXt2d,60.19
+Barrel,VoxelNeXt,67.64
+Barrel,DSVT (Voxel),64.44
+Barrel,HEDNet,66.46
+Tent,PointPillars,76.83
+Tent,PointRCNN,78.77
+Tent,PV-RCNN,89.45
+Tent,Voxel-RCNN,89.52
+Tent,CenterPoint,90.25
+Tent,VoxelNeXt2d,82.94
+Tent,VoxelNeXt,92.30000000000001
+Tent,DSVT (Voxel),91.95
+Tent,HEDNet,92.38
+Box,PointPillars,37.26
+Box,PointRCNN,40.71
+Box,PV-RCNN,49.93
+Box,Voxel-RCNN,55.2
+Box,CenterPoint,62.92
+Box,VoxelNeXt2d,59.760000000000005
+Box,VoxelNeXt,67.2
+Box,DSVT (Voxel),66.23
+Box,HEDNet,65.42
+Drone_case,PointPillars,28.38
+Drone_case,PointRCNN,48.85
+Drone_case,PV-RCNN,56.230000000000004
+Drone_case,Voxel-RCNN,58.77
+Drone_case,CenterPoint,66.47
+Drone_case,VoxelNeXt2d,64.53999999999999
+Drone_case,VoxelNeXt,73.66
+Drone_case,DSVT (Voxel),72.31
+Drone_case,HEDNet,66.93
+Small_bin,PointPillars,26.150000000000002
+Small_bin,PointRCNN,17.29
+Small_bin,PV-RCNN,41.959999999999994
+Small_bin,Voxel-RCNN,49.08
+Small_bin,CenterPoint,54.36
+Small_bin,VoxelNeXt2d,54.26
+Small_bin,VoxelNeXt,57.720000000000006
+Small_bin,DSVT (Voxel),60.17
+Small_bin,HEDNet,58.51
+Ramp,PointPillars,36.76
+Ramp,PointRCNN,57.620000000000005
+Ramp,PV-RCNN,60.540000000000006
+Ramp,Voxel-RCNN,62.63999999999999
+Ramp,CenterPoint,70.46
+Ramp,VoxelNeXt2d,71.19
+Ramp,VoxelNeXt,71.21
+Ramp,DSVT (Voxel),74.42
+Ramp,HEDNet,70.75
+Sitting_person,PointPillars,1.26
+Sitting_person,PointRCNN,3.7199999999999998
+Sitting_person,PV-RCNN,15.1
+Sitting_person,Voxel-RCNN,17.580000000000002
+Sitting_person,CenterPoint,38.879999999999995
+Sitting_person,VoxelNeXt2d,26.009999999999998
+Sitting_person,VoxelNeXt,39.290000000000006
+Sitting_person,DSVT (Voxel),45.01
+Sitting_person,HEDNet,34.150000000000006
+Standing_person,PointPillars,32.190000000000005
+Standing_person,PointRCNN,29.880000000000003
+Standing_person,PV-RCNN,42.55
+Standing_person,Voxel-RCNN,44.78
+Standing_person,CenterPoint,50.260000000000005
+Standing_person,VoxelNeXt2d,45.92
+Standing_person,VoxelNeXt,51.739999999999995
+Standing_person,DSVT (Voxel),54.800000000000004
+Standing_person,HEDNet,48.42
+Cone,PointPillars,0.52
+Cone,PointRCNN,0
+Cone,PV-RCNN,0
+Cone,Voxel-RCNN,0
+Cone,CenterPoint,2.71
+Cone,VoxelNeXt2d,7.61
+Cone,VoxelNeXt,5.59
+Cone,DSVT (Voxel),20.73
+Cone,HEDNet,39.92
+Flag,PointPillars,0.97
+Flag,PointRCNN,0.75
+Flag,PV-RCNN,31.180000000000003
+Flag,Voxel-RCNN,31.45
+Flag,CenterPoint,39.01
+Flag,VoxelNeXt2d,29.520000000000003
+Flag,VoxelNeXt,42.75
+Flag,DSVT (Voxel),33.82
+Flag,HEDNet,38.53
+Pipe,PointPillars,14.14
+Pipe,PointRCNN,0
+Pipe,PV-RCNN,0
+Pipe,Voxel-RCNN,0
+Pipe,CenterPoint,30.680000000000003
+Pipe,VoxelNeXt2d,37.09
+Pipe,VoxelNeXt,29.54
+Pipe,DSVT (Voxel),45.85
+Pipe,HEDNet,86.95
+Porta_potty,PointPillars,13.13
+Porta_potty,PointRCNN,70.86
+Porta_potty,PV-RCNN,38.940000000000005
+Porta_potty,Voxel-RCNN,26.33
+Porta_potty,CenterPoint,43.730000000000004
+Porta_potty,VoxelNeXt2d,40.11
+Porta_potty,VoxelNeXt,52.790000000000006
+Porta_potty,DSVT (Voxel),62.949999999999996
+Porta_potty,HEDNet,49.33
+Play_tunnel,PointPillars,26.07
+Play_tunnel,PointRCNN,0.54
+Play_tunnel,PV-RCNN,27.439999999999998
+Play_tunnel,Voxel-RCNN,9.520000000000001
+Play_tunnel,CenterPoint,57.60999999999999
+Play_tunnel,VoxelNeXt2d,60.25
+Play_tunnel,VoxelNeXt,60.309999999999995
+Play_tunnel,DSVT (Voxel),63.43
+Play_tunnel,HEDNet,62.46000000000001
